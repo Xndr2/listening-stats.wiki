@@ -6,9 +6,11 @@ Listening Stats gives you a detailed breakdown of your music habits directly ins
 
 ## How It Works
 
-The extension uses one of two data sources to build your stats:
+The extension uses one of three data sources to build your stats:
 
-**Last.fm (recommended)** records every song you play across all your devices automatically. This gives you accurate play counts and a complete listening history. It requires a free Last.fm account and a quick one time setup.
+**stats.fm (recommended)** provides accurate play counts and listening duration from your Spotify history. It only requires a free stats.fm account and your username. No API key needed.
+
+**Last.fm** records every song you play across all your devices automatically. This gives you accurate play counts and a complete listening history. It requires a free Last.fm account and an API key.
 
 **Local Tracking** stores your listening data on your computer using IndexedDB. It works without any accounts but only tracks plays on the device where Spicetify is installed.
 
@@ -31,6 +33,7 @@ When you open Listening Stats for the first time, a setup screen will ask you to
 ## Quick Links
 
 * [Installation](Installation)
+* [stats.fm Setup Guide](stats.fm-Setup-Guide)
 * [Last.fm Setup Guide](Last.fm-Setup-Guide)
 * [Usage Guide](Usage-Guide)
 * [Troubleshooting](Troubleshooting)
@@ -39,4 +42,4 @@ When you open Listening Stats for the first time, a setup screen will ask you to
 
 * [Spicetify](https://spicetify.app/) installed and working
 * Spotify desktop client
-* (Optional) A free [Last.fm](https://www.last.fm) account for cross device tracking
+* (Optional) A free [stats.fm](https://stats.fm) or [Last.fm](https://www.last.fm) account for accurate play counts
