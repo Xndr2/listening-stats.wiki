@@ -2,6 +2,7 @@
 
 * [Home](Home)
 * [Installation](Installation)
+* [stats.fm Setup Guide](stats.fm-Setup-Guide)
 * [Last.fm Setup Guide](Last.fm-Setup-Guide)
 
 **Using the App**
