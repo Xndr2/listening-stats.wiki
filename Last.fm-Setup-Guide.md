@@ -37,6 +37,7 @@ Once connected, Last.fm will start recording your plays in the background. There
 The extension needs an API key to read your listening data from Last.fm. This is free and only takes a moment.
 
 1. Go to [last.fm/api/account/create](https://www.last.fm/api/account/create)
+   * Or if you already have one, find it at [last.fm/api/accounts](https://www.last.fm/api/accounts)
    * You must be logged in to your Last.fm account
 2. Fill out the form:
    * **Application name**: anything you want (for example: `Listening Stats`)
